@@ -50,12 +50,25 @@ const initializeRoleCodeMap = (
   return roleCodeMap;
 };
 
-const ROLE_CODE_REGEX = /^0x[0-9a-f]{64}$/;
+/**
+ * Returns the role names known for a contract: DEFAULT_ADMIN, its named roles, and the names given to
+ * roles whose hash is not derived from their name.
+ */
+export const getKnownRoleNames = ({
+  roleNames,
+  collector,
+  roleCodes,
+}: {
+  roleNames: string[];
+  collector?: boolean;
+  roleCodes?: Record<string, string>;
+}): string[] => [...new Set(initializeRoleCodeMap(roleNames, collector, roleCodes).values())];
 
 /**
- * Whether a role key is a raw role hash, i.e. a role that had no known name when its events were processed.
+ * Whether a role key has no known name, i.e. it is the raw role hash its events were kept under.
  */
-export const isUnknownRoleKey = (roleKey: string): boolean => ROLE_CODE_REGEX.test(roleKey);
+export const isUnknownRoleKey = (roleKey: string, knownRoleNames: string[]): boolean =>
+  !knownRoleNames.includes(roleKey);
 
 /**
  * Processes RoleGranted/RoleRevoked events to determine current role assignments.
@@ -88,11 +101,14 @@ export const getRoleAdmins = ({
   eventLogs: RoleEventLog[];
 }): Record<string, string[]> => {
   const roleHexToNameMap = initializeRoleCodeMap(roleNames, collector, roleCodes);
+  const knownRoleNames = [...new Set(roleHexToNameMap.values())];
   const roles: Record<string, string[]> = {};
 
   // Previously unknown roles that now have a name are merged into it
   for (const [roleKey, accounts] of Object.entries(oldRoles)) {
-    const key = isUnknownRoleKey(roleKey) ? (roleHexToNameMap.get(roleKey) ?? roleKey) : roleKey;
+    const key = isUnknownRoleKey(roleKey, knownRoleNames)
+      ? (roleHexToNameMap.get(roleKey) ?? roleKey)
+      : roleKey;
     roles[key] = [...new Set([...(roles[key] ?? []), ...accounts])];
   }
 
@@ -117,7 +133,7 @@ export const getRoleAdmins = ({
 
   // Unknown roles with no holders left carry no information
   for (const roleKey of Object.keys(roles)) {
-    if (isUnknownRoleKey(roleKey) && roles[roleKey].length === 0) {
+    if (isUnknownRoleKey(roleKey, knownRoleNames) && roles[roleKey].length === 0) {
       delete roles[roleKey];
     }
   }

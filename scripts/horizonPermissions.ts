@@ -13,7 +13,7 @@ import {
   PermissionsJson,
 } from '../helpers/types.js';
 import { generateRoles } from '../helpers/jsonParsers.js';
-import { isUnknownRoleKey } from '../helpers/adminRoles.js';
+import { getKnownRoleNames, isUnknownRoleKey } from '../helpers/adminRoles.js';
 import { uniqueAddresses } from '../helpers/addressUtils.js';
 import { createOwnerResolver } from '../helpers/ownerResolver.js';
 import {
@@ -67,6 +67,17 @@ export const getRwaAuthorizedTransferRoleCodes = async (
 };
 
 /**
+ * Returns the role names known for the RwaATokenManager without a chain read: DEFAULT_ADMIN and one
+ * transfer role per asset in the address book.
+ */
+export const getRwaATokenManagerRoleNames = (addressBook: AddressBook): string[] =>
+  getKnownRoleNames({
+    roleNames: Object.keys((addressBook.ASSETS as Record<string, unknown>) ?? {}).map(
+      (symbol) => `${AUTHORIZED_TRANSFER_PREFIX}${symbol}`,
+    ),
+  });
+
+/**
  * Resolves the permissions of the Horizon-only contracts: the RwaATokenManager, whose admin grants
  * per-aToken rights to move users' RWA aTokens, and the LlamaRisk parameter registry bounding the NAV
  * price feeds.
@@ -76,6 +87,7 @@ export const resolveHorizonModifiers = async (
   provider: Client,
   permissionsObject: PermissionsJson,
   rwaATokenManagerRoles: Record<string, string[]>,
+  knownRoleNames: string[],
 ): Promise<{ horizonPermissions: Contracts }> => {
   const obj: Contracts = {};
   const roles = generateRoles(permissionsObject);
@@ -94,7 +106,7 @@ export const resolveHorizonModifiers = async (
       .filter((roleName) => rwaATokenManagerRoles[roleName].length > 0)
       .sort()
       .map((roleName) => ({
-        modifier: isUnknownRoleKey(roleName)
+        modifier: isUnknownRoleKey(roleName, knownRoleNames)
           ? `onlyAuthorizedTransfer(unknown aToken, role ${roleName})`
           : `onlyAuthorizedTransfer(${roleName.slice(AUTHORIZED_TRANSFER_PREFIX.length)})`,
         addresses: uniqueAddresses(

@@ -18,7 +18,22 @@ import {
   getEmissionAdminsByPool,
   saveJson,
 } from '../helpers/fileSystem.js';
-import { getNetowkName, isV4Pool, networkConfigs, Pools } from '../helpers/configs.js';
+import {
+  clinicStewardRoleNames,
+  collectorRoleNames,
+  getNetowkName,
+  ghoRoleNames,
+  granularGuardianRoleNames,
+  horizonProtocolRoleNames,
+  isV4Pool,
+  networkConfigs,
+  Pools,
+  protocolRoleNames,
+  umbrellaIncentivesRoleNames,
+  umbrellaRoleNames,
+} from '../helpers/configs.js';
+import { getKnownRoleNames } from '../helpers/adminRoles.js';
+import { getRwaATokenManagerRoleNames } from './horizonPermissions.js';
 import {
   parseCliArgs,
   getNetworksToProcess,
@@ -648,8 +663,18 @@ export const generateTable = (network: string, pool: string): string => {
     readmeByNetwork += guardianTable + '\n';
   }
   // Admins table
+  const poolConfig = networkConfigs[Number(network)].pools[pool];
+  const adminRoleNames = poolConfig?.ghoBlock
+    ? ghoRoleNames
+    : pool === Pools.HORIZON
+      ? horizonProtocolRoleNames
+      : protocolRoleNames;
   readmeByNetwork += generateRoleTable(
-    { title: 'Admins', roles: poolPermitsByContract.roles?.role },
+    {
+      title: 'Admins',
+      roles: poolPermitsByContract.roles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: adminRoleNames }),
+    },
     tableCtx,
   );
 
@@ -671,7 +696,11 @@ export const generateTable = (network: string, pool: string): string => {
 
   // Granular Guardian Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Granular Guardian Admins', roles: poolPermitsByContract.govV3?.ggRoles?.role },
+    {
+      title: 'Granular Guardian Admins',
+      roles: poolPermitsByContract.govV3?.ggRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: granularGuardianRoleNames }),
+    },
     tableCtx,
   );
 
@@ -680,25 +709,43 @@ export const generateTable = (network: string, pool: string): string => {
     ? { ...poolPermitsByContract.umbrella.umbrellaRoles.role, ...poolPermitsByContract.umbrella.umbrellaIncentivesRoles.role }
     : undefined;
   readmeByNetwork += generateRoleTable(
-    { title: 'Umbrella Admins', roles: umbrellaRoles },
+    {
+      title: 'Umbrella Admins',
+      roles: umbrellaRoles,
+      knownRoleNames: getKnownRoleNames({
+        roleNames: [...umbrellaRoleNames, ...umbrellaIncentivesRoleNames],
+      }),
+    },
     tableCtx,
   );
 
   // RwaATokenManager Admins table (Horizon)
   readmeByNetwork += generateRoleTable(
-    { title: 'RwaATokenManager Admins', roles: poolPermitsByContract.rwaATokenManager?.rwaATokenManagerRoles?.role },
+    {
+      title: 'RwaATokenManager Admins',
+      roles: poolPermitsByContract.rwaATokenManager?.rwaATokenManagerRoles?.role,
+      knownRoleNames: getRwaATokenManagerRoleNames(poolConfig?.addressBook ?? {}),
+    },
     tableCtx,
   );
 
   // Collector Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Collector Admins', roles: poolPermitsByContract.collector?.cRoles?.role },
+    {
+      title: 'Collector Admins',
+      roles: poolPermitsByContract.collector?.cRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: collectorRoleNames, collector: true }),
+    },
     tableCtx,
   );
 
   // Clinic Steward Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Clinic Steward Admins', roles: poolPermitsByContract.clinicSteward?.clinicStewardRoles?.role },
+    {
+      title: 'Clinic Steward Admins',
+      roles: poolPermitsByContract.clinicSteward?.clinicStewardRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: clinicStewardRoleNames }),
+    },
     tableCtx,
   );
 

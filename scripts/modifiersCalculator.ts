@@ -46,7 +46,7 @@ import {
   getEmissionAdminsByPool,
   saveEmissionAdminsByPool,
 } from '../helpers/fileSystem.js';
-import { getRoleAdmins } from '../helpers/adminRoles.js';
+import { getKnownRoleNames, getRoleAdmins } from '../helpers/adminRoles.js';
 import { resolveV2Modifiers } from './v2Permissions.js';
 import { resolveV3Modifiers } from './v3Permissions.js';
 import { resolveGovV2Modifiers } from './governancePermissions.js';
@@ -785,11 +785,12 @@ const generateNetworkPermissions = async (
       logTableGeneration(network, poolKey, 'Horizon RWA contracts', indexedLatestBlock || pool.rwaATokenManagerBlock);
 
       // Process RWA_A_TOKEN_MANAGER roles from indexed events
+      const roleCodes = await getRwaAuthorizedTransferRoleCodes(pool.addressBook, poolProvider);
       const rwaATokenManagerRoles: Roles = {
         role: getRoleAdmins({
           oldRoles: (fullJson[poolKey]?.rwaATokenManager?.rwaATokenManagerRoles?.role) || {},
           roleNames: [],
-          roleCodes: await getRwaAuthorizedTransferRoleCodes(pool.addressBook, poolProvider),
+          roleCodes,
           eventLogs: indexedEvents['RWA_A_TOKEN_MANAGER'] || [],
         }),
       };
@@ -799,6 +800,7 @@ const generateNetworkPermissions = async (
         poolProvider,
         getStaticPermissionsJson(pool.functionsPermissionsHorizonJson),
         rwaATokenManagerRoles.role,
+        getKnownRoleNames({ roleNames: [], roleCodes }),
       );
       poolPermissions = { ...poolPermissions, ...horizonPermissions };
       rwaATokenManager = { rwaATokenManagerRoles };
