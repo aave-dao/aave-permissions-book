@@ -1,0 +1,25 @@
+out/permissions/1-permissions.json
+  s_2bc10e7d26489f::t_6f421a91664ff2 14555,14662-14674,14752-14764,15001-15006
+out/ETHEREUM-HORIZON.md
+  s_2bc10e7d26489f::t_6f421a91664ff2 59,65,72,106-107
+out/permissions/emission-admins/1-HORIZON-emission-admins.json
+  s_2bc10e7d26489f::t_6f421a91664ff2 4,12,16,24,28,36,48,60,72,84,96
+out/permissions/metadata/1-metadata.json
+  s_2bc10e7d26489f::t_6f421a91664ff2 483,488,493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57716f2c20560772335b149453eb206d66073846",
+  "prompts": {},
+  "sessions": {
+    "s_2bc10e7d26489f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c17fbce8-c529-4890-a816-221a667180e8",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Alexandru Niculae <43644109+avniculae@users.noreply.github.com>"
+    }
+  }
+}
