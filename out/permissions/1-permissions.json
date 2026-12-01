@@ -14552,16 +14552,7 @@
           },
           {
             "modifier": "onlyEmissionAdmin",
-            "addresses": [
-              {
-                "address": "0xac140648435d03f784879cd789130F22Ef588Fcd",
-                "owners": [
-                  "0x57ab7ee15cE5ECacB1aB84EE42D5A9d0d8112922",
-                  "0x329c54289Ff5D6B7b7daE13592C6B1EDA1543eD4"
-                ],
-                "signersThreshold": 1
-              }
-            ],
+            "addresses": [],
             "functions": [
               "configureAssets",
               "setTransferStrategy",
@@ -14669,6 +14660,19 @@
             ]
           },
           {
+            "modifier": "onlyAuthorizedTransfer(HINC)",
+            "addresses": [
+              {
+                "address": "0x59c1eAcEc450c57Dcb9b8725d0F96635C2b676Ee",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "transferRwaAToken"
+            ]
+          },
+          {
             "modifier": "onlyAuthorizedTransfer(JAAA)",
             "addresses": [
               {
@@ -14735,6 +14739,19 @@
           },
           {
             "modifier": "onlyAuthorizedTransfer(mGLOBAL)",
+            "addresses": [
+              {
+                "address": "0x8003544D32eE074aA8A1fb72129Fa8Ef7fe02E5f",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "transferRwaAToken"
+            ]
+          },
+          {
+            "modifier": "onlyAuthorizedTransfer(mWIN)",
             "addresses": [
               {
                 "address": "0x8003544D32eE074aA8A1fb72129Fa8Ef7fe02E5f",
@@ -14981,6 +14998,12 @@
           ],
           "AUTHORIZED_TRANSFER_mGLOBAL": [
             "0x8003544D32eE074aA8A1fb72129Fa8Ef7fe02E5f"
+          ],
+          "AUTHORIZED_TRANSFER_mWIN": [
+            "0x8003544D32eE074aA8A1fb72129Fa8Ef7fe02E5f"
+          ],
+          "AUTHORIZED_TRANSFER_HINC": [
+            "0x59c1eAcEc450c57Dcb9b8725d0F96635C2b676Ee"
           ]
         }
       }

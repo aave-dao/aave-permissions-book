@@ -1,7 +1,7 @@
 {
   "0x946281A2d0DD6e650d08f74833323D66AE4c8b12": {
     "symbol": "aHorRwaGHO",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xdec2401c9B0B2E480e627E2a712C11AdDbf46E3e": {
     "symbol": "variableDebtHorRwaGHO",
@@ -9,11 +9,11 @@
   },
   "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f": {
     "symbol": "GHO",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0x68215B6533c47ff9f7125aC95adf00fE4a62f79e": {
     "symbol": "aHorRwaUSDC",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0x4139EcBe83d78ef5EFF0A6eDA6f894Be9D590FC7": {
     "symbol": "variableDebtHorRwaUSDC",
@@ -21,11 +21,11 @@
   },
   "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48": {
     "symbol": "USDC",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xE3190143Eb552456F88464662f0c0C4aC67A77eB": {
     "symbol": "aHorRwaRLUSD",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xACE8a1c0eC12aE81814377491265b47F4eE5D3dD": {
     "symbol": "variableDebtHorRwaRLUSD",
@@ -33,7 +33,7 @@
   },
   "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD": {
     "symbol": "RLUSD",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0x4E58a2E433A739726134c83d2f07b2562e8dFdB3": {
     "symbol": "aHorRwaUSTB",
@@ -45,7 +45,7 @@
   },
   "0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e": {
     "symbol": "USTB",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0x08b798c40b9AB931356d9aB4235F548325C4cb80": {
     "symbol": "aHorRwaUSCC",
@@ -57,7 +57,7 @@
   },
   "0x14d60E7FDC0D71d8611742720E4C50E7a974020c": {
     "symbol": "USCC",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xc167932AC4EEc2B65844EF00D31b4550250536A5": {
     "symbol": "aHorRwaUSYC",
@@ -69,7 +69,7 @@
   },
   "0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b": {
     "symbol": "USYC",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0x844f07AB09aa5dBDCE6A9b1206CE150E1eaDacCb": {
     "symbol": "aHorRwaJTRSY",
@@ -81,7 +81,7 @@
   },
   "0x8c213ee79581Ff4984583C6a801e5263418C4b86": {
     "symbol": "JTRSY",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xB0EC6c4482Ac1Ef77bE239C0AC833CF37A27c876": {
     "symbol": "aHorRwaJAAA",
@@ -93,7 +93,7 @@
   },
   "0x5a0F93D040De44e78F251b03c43be9CF317Dcf64": {
     "symbol": "JAAA",
-    "emissionAdmin": "0xac140648435d03f784879cd789130F22Ef588Fcd"
+    "emissionAdmin": "0x0000000000000000000000000000000000000000"
   },
   "0xE1CfD16b8E4B1C86Bb5b7A104cfEFbc7b09326dD": {
     "symbol": "aHorRwaVBILL",
