@@ -1,0 +1,30 @@
+scripts/horizonPermissions.ts
+  s_2bc10e7d26489f::t_9165670bd70d07 16,69-79,90,109
+scripts/modifiersCalculator.ts
+  s_2bc10e7d26489f::t_9165670bd70d07 788,793,803
+  s_2bc10e7d26489f::t_f1c5f5e76fc1a0 49
+scripts/createTables.ts
+  s_2bc10e7d26489f::t_f1c5f5e76fc1a0 22-23,25-27,31-33,35-36,666-671,673-677,699-703,712-718,724-728,734-738,744-748
+  s_2bc10e7d26489f::t_d2c98295e6fde6 24,28-30,34
+  s_2bc10e7d26489f::t_9b90d2fdfcdc58 21
+helpers/tableGenerator.ts
+  s_2bc10e7d26489f::t_9165670bd70d07 2-3,46-47,177,189,234-238
+helpers/adminRoles.ts
+  s_2bc10e7d26489f::t_9165670bd70d07 53-65,68,70-71,104,109-111,136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4cedce436a1cc2a51ab274557b6e6a89bba28793",
+  "prompts": {},
+  "sessions": {
+    "s_2bc10e7d26489f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c17fbce8-c529-4890-a816-221a667180e8",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Alexandru Niculae <43644109+avniculae@users.noreply.github.com>"
+    }
+  }
+}
