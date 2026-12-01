@@ -591,5 +591,52 @@
         "roles": ["onlyRole"]
       }
     ]
+  },
+  {
+    "contract": "Collector",
+    "proxyAdmin": true,
+    "functions": [
+      {
+        "name": "approve",
+        "roles": ["onlyFundsAdmin"]
+      },
+      {
+        "name": "transfer",
+        "roles": ["onlyFundsAdmin"]
+      },
+      {
+        "name": "setFundsAdmin",
+        "roles": ["onlyFundsAdmin"]
+      },
+      {
+        "name": "createStream",
+        "roles": ["onlyFundsAdmin"]
+      },
+      {
+        "name": "withdrawFromStream",
+        "roles": ["onlyAdminOrRecipient"]
+      },
+      {
+        "name": "cancelStream",
+        "roles": ["onlyAdminOrRecipient"]
+      }
+    ]
+  },
+  {
+    "contract": "ProxyAdmin",
+    "functions": [
+      {
+        "name": "changeProxyAdmin",
+        "roles": ["onlyOwner"]
+      },
+      {
+        "name": "upgrade",
+        "roles": ["onlyOwner"]
+      },
+      {
+        "name": "upgradeAndCall",
+        "roles": ["onlyOwner"]
+      }
+    ]
   }
 ]

@@ -13,6 +13,7 @@ export interface V4Config {
   roleLabels?: Record<string, string>;
   tokenizationSpokesAddressBook?: Record<string, string>;
   aclBlock?: number;
+  collectorBlock?: number;
   ppcPermissionsJson?: string;
   ppcAddressBook?: AddressBook;
 }

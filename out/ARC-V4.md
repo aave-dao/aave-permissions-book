@@ -13,6 +13,8 @@
 |  [Manual AGRS](https://explorer.arc.io/address/0x73adb67D5De247D40152Cf06aC16174b3d87D2c8) |  not upgradeable | |--------|--------|
 |  [PoolAddressesProvider](https://explorer.arc.io/address/0xf74284E5aeDC3AD57CD2Fa2461bf2E1762422a12) |  not upgradeable | |--------|--------|
 |  [ACLManager](https://explorer.arc.io/address/0x4d4B307857eFff79E786923F2A277ea298E88aEA) |  not upgradeable | |--------|--------|
+|  [Collector](https://explorer.arc.io/address/0x5d9fFA379BAe973516FdaB98ba12E4E074932260) |  Multi-sig | |--------|--------|
+|  [CollectorProxyAdmin](https://explorer.arc.io/address/0x3beabbb58f09ab9e61018f3cff80c1f30d2bef2b) |  not upgradeable | |--------|--------|
 
 ### TokenizationSpokes upgradeability
 | contract |upgradeable by |
@@ -48,6 +50,9 @@
 |  [Manual AGRS](https://explorer.arc.io/address/0x73adb67D5De247D40152Cf06aC16174b3d87D2c8) |  - |  onlyRiskCouncil |  [Risk Council](https://explorer.arc.io/address/0xa3b6DA2C0853357dfd5bd0ae1A4f07dDB52682d1) |  updateHubAssetIRs, updateHubSpokeCaps, updateReserveConfigs, updateDynamicReserveConfigs, addDynamicReserveConfigs, updateSpokeLiquidationConfigs, updateLstPriceCaps, updateStablePriceCaps, updatePendleDiscountRates | |--------|--------|--------|--------|--------|
 |  [PoolAddressesProvider](https://explorer.arc.io/address/0xf74284E5aeDC3AD57CD2Fa2461bf2E1762422a12) |  - |  onlyOwner |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) |  setMarketId, setAddress, setAddressAsProxy, setPoolImpl, setPoolConfiguratorImpl, setPriceOracle, setACLManager, setACLAdmin, setPriceOracleSentinel, setPoolDataProvider | |--------|--------|--------|--------|--------|
 |  [ACLManager](https://explorer.arc.io/address/0x4d4B307857eFff79E786923F2A277ea298E88aEA) |  - |  onlyRole |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9), [V4 Security Council Executor](https://explorer.arc.io/address/0x8e79b0541122d3822eC93082cEB1ab03EDBc1Fd5) |  setRoleAdmin | |--------|--------|--------|--------|--------|
+|  [Collector](https://explorer.arc.io/address/0x5d9fFA379BAe973516FdaB98ba12E4E074932260) |  [CollectorProxyAdmin](https://explorer.arc.io/address/0x3BeaBBb58f09AB9e61018f3CFF80c1F30D2BEF2B) |  onlyFundsAdmin |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) |  approve, transfer, setFundsAdmin, createStream | |--------|--------|--------|--------|--------|
+|  [Collector](https://explorer.arc.io/address/0x5d9fFA379BAe973516FdaB98ba12E4E074932260) |  [CollectorProxyAdmin](https://explorer.arc.io/address/0x3BeaBBb58f09AB9e61018f3CFF80c1F30D2BEF2B) |  onlyAdminOrRecipient |  [CollectorProxyAdmin](https://explorer.arc.io/address/0x3BeaBBb58f09AB9e61018f3CFF80c1F30D2BEF2B), [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) |  withdrawFromStream, cancelStream | |--------|--------|--------|--------|--------|
+|  [CollectorProxyAdmin](https://explorer.arc.io/address/0x3beabbb58f09ab9e61018f3cff80c1f30d2bef2b) |  - |  onlyOwner |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) |  changeProxyAdmin, upgrade, upgradeAndCall | |--------|--------|--------|--------|--------|
 
 ### PositionManagers Contracts
 | contract |proxyAdmin |modifier |permission owner |functions |
@@ -93,4 +98,10 @@
 |  SPOKE_CONFIGURATOR_ROLE |  [SpokeConfigurator](https://explorer.arc.io/address/0x102610d2A7Fd87A85ad8fdCfC78879be8Fd40576), [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) | |--------|--------|
 |  SPOKE_USER_POSITION_UPDATER_ROLE |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) | |--------|--------|
 |  SPOKE_CONFIGURATOR_DOMAIN_ADMIN_ROLE |  [V4 Security Council Executor](https://explorer.arc.io/address/0x8e79b0541122d3822eC93082cEB1ab03EDBc1Fd5), [Manual AGRS](https://explorer.arc.io/address/0x73adb67D5De247D40152Cf06aC16174b3d87D2c8), [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) | |--------|--------|
+
+### Collector Admins
+| Role |Contract |
+|----------|----------|
+|  DEFAULT_ADMIN |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) | |--------|--------|
+|  FUNDS_ADMIN_ROLE |  [V4 Security Council](https://explorer.arc.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9) | |--------|--------|
 
