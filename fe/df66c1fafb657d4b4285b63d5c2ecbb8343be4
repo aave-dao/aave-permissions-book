@@ -1,0 +1,222 @@
+out/permissions/emission-admins/42161-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 84,108,180,208,216,220,228,232,240-244
+out/XLAYER-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 65,119
+out/permissions/137-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 318,631,693-694,696-698,747-748,750-752,770-771,773-775
+helpers/configs/networks/arbitrum.ts
+  s_2bc10e7d26489f::t_6db61c299c9fee 22-27
+out/permissions/emission-admins/146-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48
+out/permissions/metadata/5042-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,18
+out/permissions/196-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 367,707-708,710-712,761-762,764-766,784-785,787-789
+out/permissions/emission-admins/59144-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72,76,84,88,96
+out/permissions/534352-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 282
+out/permissions/metadata/196-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33,38
+out/permissions/100-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 328,580,646-647,649-651,700-701,703-705,723-724,726-728
+out/permissions/42161-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 338,579-845,883,945-946,948-950,999-1000,1002-1004,1022-1023,1025-1027
+out/MEGAETH-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 62,98
+out/permissions/emission-admins/42220-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72
+out/permissions/emission-admins/137-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 84,96,216,228,240,253-260
+out/CELO-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 61,99
+out/permissions/emission-admins/1868-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36
+out/permissions/metadata/100-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,43,48
+out/permissions/10-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 318,672-673,675-677,726-727,729-731,749-750,752-754
+out/permissions/emission-admins/10-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 84,96,108,120,169-172
+out/ETHEREUM-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 92,210,219
+out/BASE-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 68,119,128
+out/GNOSIS-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 70,125,134
+out/permissions/143-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 705-706,708-710,759-760,762-764,782-783,785-787
+out/permissions/5000-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 347,512-513,515-517,566-567,569-571,589-590,592-594
+out/MONAD-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 122
+out/permissions/emission-admins/1088-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 24
+out/ETHEREUM-ETHERFI.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 65
+out/permissions/emission-admins/196-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72,76,84,88,96,100,108
+out/permissions/emission-admins/534352-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 36,52,60
+out/permissions/emission-admins/8453-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,48,52,60,88,96,100,108,112,120,136,144,148,156,160,168,172,180
+out/permissions/emission-admins/9745-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72,76,84,88,96,100,108,112,120,124,132,136,144,148,156,160,168,172,176,180,184,188,192,196,200,204
+out/permissions/metadata/10-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,53,58
+abis/llamaRisk.ts
+  s_2bc10e7d26489f::t_6db61c299c9fee 1747-2426
+out/BASE-V4.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 70
+out/permissions/metadata/42161-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,53,58
+out/permissions/metadata/42220-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33
+out/ETHEREUM-LIDO.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 69,116
+out/permissions/metadata/56-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,58,63
+out/ETHEREUM-V4.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 169
+out/MANTLE-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 62,98
+out/INK-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 46
+out/permissions/324-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 282,453-454,457-459,507-508,511-513,530-531,534-536
+out/permissions/emission-admins/1-LIDO-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,52,60,64,72,88,96,100,108,112,116,120,124,128,132-376
+out/permissions/9745-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 312,742,810-811,813-815,864-865,867-869,887-888,890-892
+out/permissions/4326-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 347,512-513,515-517,566-567,569-571,589-590,592-594
+out/permissions/metadata/137-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,63,68
+out/permissions/metadata/60808-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3
+out/permissions/metadata/8453-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,53,63,68,73,83
+out/permissions/43114-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 387,666-667,729-730,732-734,783-784,786-788,806-807,809-811,3849-3850,4211-4226
+  s_2bc10e7d26489f::t_49846a385e6239 4227-4240
+out/BINANCE-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 70,124,133
+out/permissions/emission-admins/1-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 12,24,204,328,336,360,384,396,408,424,432,436,444,448,456,460,468,472,480,484,492,496,504,508,516,520,528,532,540,544,552,556,564,568,576,580,588,592,600,612,624,628,636,640,648,652,660,664,672,676,684,700,708,712,720,724,732,736,744,748,756,760,764,768,772,776,780,784,788,792-836
+out/ETHEREUM-GHO.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 65
+out/permissions/emission-admins/56-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 84,88,96
+out/permissions/emission-admins/43114-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 84,96,108,148,156,160,168,172,180,184,192,196,204,208,216-220
+out/permissions/metadata/143-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33
+ADDING_POOL_TYPES.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 497
+out/permissions/metadata/5000-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,38,43
+out/permissions/metadata/9745-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,43,48
+out/permissions/metadata/1-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,43,53,63,83,98,123,128,133,138,143,148,153,163,443,458
+statics/functionsPermissionsLlamaRisk.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 151-252
+out/permissions/metadata/324-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,38
+out/POLYGON-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 75,135,145
+out/SCROLL-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 62
+out/AVALANCHE-V4.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 28,90
+out/permissions/57073-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 913-914,916-918,967-968,970-972,990-991,993-995
+out/LINEA-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 64,115,124
+out/permissions/emission-admins/100-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 72,100,108
+out/permissions/metadata/1088-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,38
+out/SONIC-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 69,111
+out/permissions/emission-admins/324-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 60,64,72,76,84,88,96
+out/permissions/59144-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 282,527,592-593,595-597,646-647,649-651,669-670,672-674
+scripts/llamaRiskPermissions.ts
+  s_2bc10e7d26489f::t_6db61c299c9fee 7-9,16,18-26,38-46,48-52,54,63,69-71,76,82-83,86-132,150,155,163-192,195-196,198-211,213,215-230,235,238-240,243-245,251-299
+  s_2bc10e7d26489f::t_aeab72c3ded8ad 300
+out/permissions/1868-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 282
+out/permissions/1-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 783,1533-1534,1605-1606,1608-1610,1663-1664,1666-1668,1687-1688,1690-1692,1734-1735,1737-1739,1757-1758,1760-1762,4325,4638-4639,5279,9786-9787,9812-9813,9841-9842,9905-9906,9949-9950,10039-10040,11455-11456
+out/ZKSYNC-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 61,97
+CONTRIBUTING.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 1-101
+out/permissions/metadata/4326-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33
+out/PLASMA-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 71,136,145
+out/permissions/42220-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 263,447-448,450-452,501-502,504-506,524-525,527-529
+out/permissions/8453-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 348,613-614,681-682,684-686,735-736,738-740,758-759,761-763,2689-2690
+out/permissions/emission-admins/1-ETHERFI-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 36,52,56,60,64,68,72-368
+out/permissions/metadata/534352-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,38
+out/permissions/metadata/57073-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,18,33,43,48
+out/permissions/metadata/43114-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,33,63,68,73,83,144-146
+  s_2bc10e7d26489f::t_4d39dd67d15a48 147-148
+out/permissions/1088-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 263,444-445,447-449,498-499,501-503,521-522,524-526
+out/ARBITRUM-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 23-28,75,88-100,138,142,152
+out/permissions/56-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 318,570,635-636,638-640,689-690,692-694,712-713,715-717
+out/permissions/emission-admins/5000-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72,76,84,88,96,100,108,112,120
+out/permissions/metadata/59144-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,63,68
+out/AVALANCHE-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 77,133,143
+package.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 13,19,21,23
+out/permissions/metadata/146-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33
+out/permissions/emission-admins/4326-V3-emission-admins.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 4,12,16,24,28,36,40,48,52,60,64,72,76,84,88,92,96
+out/OPTIMISM-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 69,122
+out/permissions/146-permissions.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 318,527-528,530-532,581-582,584-586,604-605,607-609
+out/METIS-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 59,95
+out/permissions/metadata/1868-metadata.json
+  s_2bc10e7d26489f::t_6db61c299c9fee 3,28,33
+out/SONEIUM-V3.md
+  s_2bc10e7d26489f::t_6db61c299c9fee 62
+package-lock.json
+  s_2bc10e7d26489f::t_353e50c6271c5a 16,26-28,1060-1062
+scripts/modifiersCalculator.ts
+  s_2bc10e7d26489f::t_a7a2c7405d0b4c 774
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fedf66c1fafb657d4b4285b63d5c2ecbb8343be4",
+  "prompts": {},
+  "sessions": {
+    "s_2bc10e7d26489f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c17fbce8-c529-4890-a816-221a667180e8",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Alexandru Niculae <43644109+avniculae@users.noreply.github.com>"
+    }
+  }
+}
