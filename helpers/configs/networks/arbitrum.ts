@@ -19,7 +19,12 @@ const v3Pool = createV3Pool({
   crossChainControllerBlock: 112113800,
   granularGuardianBlock: 233088975,
   clinicStewardBlock: 311843330,
-  addressBook: { ...AaveV3Arbitrum, ...MiscArbitrum, ...GhoArbitrum },
+  addressBook: {
+    ...AaveV3Arbitrum,
+    ...MiscArbitrum,
+    ...GhoArbitrum,
+  },
+  functionsPermissionsLlamaRiskJson: './statics/functionsPermissionsLlamaRisk.json',
   governanceAddressBook: GovernanceV3Arbitrum,
   addresses: {
     '0x3829943c53F2d00e20B58475aF19716724bF90Ba': 'ArbAdapter',

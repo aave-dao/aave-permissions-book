@@ -10,17 +10,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bgd-labs/aave-permissions-list.git"
+    "url": "git+https://github.com/aave-dao/aave-permissions-book.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/bgd-labs/aave-permissions-list/issues"
+    "url": "https://github.com/aave-dao/aave-permissions-book/issues"
   },
-  "homepage": "https://github.com/bgd-labs/aave-permissions-list#readme",
+  "homepage": "https://github.com/aave-dao/aave-permissions-book#readme",
   "devDependencies": {
-    "@aave-dao/aave-address-book": "^4.77.3",
+    "@aave-dao/aave-address-book": "^4.79.0",
     "@types/node": "^18.8.3",
     "dotenv": "^16.0.3",
     "prettier": "^3.5.2",

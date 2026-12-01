@@ -315,51 +315,7 @@
           },
           {
             "modifier": "onlyEmissionAdmin",
-            "addresses": [
-              {
-                "address": "0xdc9A35B16DB4e126cFeDC41322b3a36454B1F772",
-                "owners": [],
-                "signersThreshold": 0
-              },
-              {
-                "address": "0x2bB25175d9B0F8965780209EB558Cc3b56cA6d32",
-                "owners": [
-                  "0xE7A4F2b1772603170111BC633cbCF1AcEbD60BCe",
-                  "0xCE990b1f86e954746AD3a57F5Aa6CFa9CC0c3348",
-                  "0x803B74766D8f79195D4DaeCF6f2aac31Dba78F25",
-                  "0x087A7AFB6975A2837453BE685EB6272576c0bC06",
-                  "0x42409227ce8C7D22B283E7DdB2F26449B49e93EF"
-                ],
-                "signersThreshold": 0
-              },
-              {
-                "address": "0x0c54a0BCCF5079478a144dBae1AFcb4FEdf7b263",
-                "owners": [
-                  "0xdEb97974dfCC73178672205A1eadDc2BDeAc1Bd4",
-                  "0x59cE4e1709c7E462F3b72Ca3e1256dFa7358FC29",
-                  "0x54DFA4B635E7eB98515fEBA81d360A3871739277",
-                  "0xf29722a899Aa9FD0836076CA1dA64212c451453C",
-                  "0xb3dA4c1Ba8De9E04f22B1554a070189F518FDCac",
-                  "0x6c20ea7778EA9F3Afd74Ce4538bc4D9d61E6ABb1",
-                  "0x02023f74ED12Df7752144aE8A23411776D4698b4",
-                  "0x1B465e27E6885Ce804638c8775c315bFdA812913",
-                  "0xF045025C845E786E343Df30cC6f67ec6BB822b34"
-                ],
-                "signersThreshold": 4
-              },
-              {
-                "address": "0xC18F11735C6a1941431cCC5BcF13AF0a052A5022",
-                "owners": [
-                  "0x04e7C0350241b818eE5c92cc260008C9898F41cf",
-                  "0xcC692077C65dd464cAA7e7ae614328914f8469b3",
-                  "0xB339918e75664a07BB650513427559920C0A0F6C",
-                  "0x8D0855047b59a5f11262f095ee724b5A59a89710",
-                  "0x59d07dc34B135B17b87840a86BFF7302039E7EDf",
-                  "0x70d80eb5390C7872233D4a9B0b0d74Ea749294c1"
-                ],
-                "signersThreshold": 3
-              }
-            ],
+            "addresses": [],
             "functions": [
               "configureAssets",
               "setTransferStrategy",
@@ -672,7 +628,7 @@
           "0x79D2aeFE6A21b26B024d9341A51f6b7897852499",
           "0x460b60565cb73845d56564384ab84BF84c13e47D",
           "0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7",
-          "0xdeCC46a4b09162F5369c5C80383AAa9159bCf192"
+          "0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83"
         ]
       }
     },
@@ -734,12 +690,12 @@
                     "0xDA5Ae43e179987a66B9831F92223567e1F38BE7D",
                     "0x1e3804357eD445251FfECbb6e40107bf03888885",
                     "0x4f96743057482a2E10253AFDacDA3fd9CF2C1DC9",
-                    "0xebED04E9137AfeBFF6a1B97aC0adf61a544eFE29",
-                    "0xbd4DCfA978c6D0d342cE36809AfFFa49d4B7f1F7",
+                    "0x61C2dAE896f93e5f0f10425914CE7868eE8A0e44",
+                    "0x2694B8A8490f10f98Da6F83d18267Eae9412CbF1",
                     "0xA3103D0ED00d24795Faa2d641ACf6A320EeD7396",
-                    "0x936CD9654271083cCF93A975919Da0aB3Bc99EF3",
-                    "0x0D2394C027602Dc4c3832Ffd849b5df45DBac0E9",
-                    "0x4C30E33758216aD0d676419c21CB8D014C68099f"
+                    "0xb291232F480F41c75802C4a60F1D2AC03404Afef",
+                    "0x985F3290d7971a840152E46d00b5ceb60A56f235",
+                    "0x9EF7c9A17c5881d54A4694785637acD93E790403"
                   ],
                   "signersThreshold": 5
                 }
@@ -788,12 +744,12 @@
                     "0xDA5Ae43e179987a66B9831F92223567e1F38BE7D",
                     "0x1e3804357eD445251FfECbb6e40107bf03888885",
                     "0x4f96743057482a2E10253AFDacDA3fd9CF2C1DC9",
-                    "0xebED04E9137AfeBFF6a1B97aC0adf61a544eFE29",
-                    "0xbd4DCfA978c6D0d342cE36809AfFFa49d4B7f1F7",
+                    "0x61C2dAE896f93e5f0f10425914CE7868eE8A0e44",
+                    "0x2694B8A8490f10f98Da6F83d18267Eae9412CbF1",
                     "0xA3103D0ED00d24795Faa2d641ACf6A320EeD7396",
-                    "0x936CD9654271083cCF93A975919Da0aB3Bc99EF3",
-                    "0x0D2394C027602Dc4c3832Ffd849b5df45DBac0E9",
-                    "0x4C30E33758216aD0d676419c21CB8D014C68099f"
+                    "0xb291232F480F41c75802C4a60F1D2AC03404Afef",
+                    "0x985F3290d7971a840152E46d00b5ceb60A56f235",
+                    "0x9EF7c9A17c5881d54A4694785637acD93E790403"
                   ],
                   "signersThreshold": 5
                 }
@@ -811,12 +767,12 @@
                     "0xDA5Ae43e179987a66B9831F92223567e1F38BE7D",
                     "0x1e3804357eD445251FfECbb6e40107bf03888885",
                     "0x4f96743057482a2E10253AFDacDA3fd9CF2C1DC9",
-                    "0xebED04E9137AfeBFF6a1B97aC0adf61a544eFE29",
-                    "0xbd4DCfA978c6D0d342cE36809AfFFa49d4B7f1F7",
+                    "0x61C2dAE896f93e5f0f10425914CE7868eE8A0e44",
+                    "0x2694B8A8490f10f98Da6F83d18267Eae9412CbF1",
                     "0xA3103D0ED00d24795Faa2d641ACf6A320EeD7396",
-                    "0x936CD9654271083cCF93A975919Da0aB3Bc99EF3",
-                    "0x0D2394C027602Dc4c3832Ffd849b5df45DBac0E9",
-                    "0x4C30E33758216aD0d676419c21CB8D014C68099f"
+                    "0xb291232F480F41c75802C4a60F1D2AC03404Afef",
+                    "0x985F3290d7971a840152E46d00b5ceb60A56f235",
+                    "0x9EF7c9A17c5881d54A4694785637acD93E790403"
                   ],
                   "signersThreshold": 5
                 },
