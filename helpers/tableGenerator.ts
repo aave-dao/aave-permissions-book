@@ -1,4 +1,6 @@
 import { explorerAddressUrlComposer } from './explorer.js';
+import { getKnownRoleNames, isUnknownRoleKey } from './adminRoles.js';
+import { ghoGSMRoleNames } from './configs/constants.js';
 import { getLineSeparator, getTableBody, getTableHeader } from './tables.js';
 import { AddressInfo, Contracts, ContractsByAddress, EmissionAdminsByToken, PoolGuardians } from './types.js';
 
@@ -41,6 +43,8 @@ export interface ContractTableConfig {
 export interface RoleTableConfig {
   title: string;
   roles: Record<string, string[]> | undefined;
+  /** Role names known for the contract. Any other key is rendered as an unknown role. */
+  knownRoleNames?: string[];
 }
 
 // ============================================================================
@@ -170,7 +174,7 @@ export const generateRoleTable = (
   config: RoleTableConfig,
   ctx: TableContext,
 ): string => {
-  const { title, roles } = config;
+  const { title, roles, knownRoleNames } = config;
 
   if (!roles || Object.keys(roles).length === 0) {
     return '';
@@ -182,7 +186,7 @@ export const generateRoleTable = (
   for (const role of Object.keys(roles)) {
     const roleAddresses = roles[role] || [];
     table += getTableBody([
-      role,
+      knownRoleNames && isUnknownRoleKey(role, knownRoleNames) ? `Unknown role ${role}` : role,
       roleAddresses
         .map((roleAddress: string) =>
           ctx.generateTableAddress(
@@ -227,7 +231,11 @@ export const generateGsmRolesTables = (
   for (const key of Object.keys(gsmRoles)) {
     const roles = gsmRoles[key]?.role;
     result += generateRoleTable(
-      { title: `Admins ${key}`, roles },
+      {
+        title: `Admins ${key}`,
+        roles,
+        knownRoleNames: getKnownRoleNames({ roleNames: ghoGSMRoleNames }),
+      },
       ctx,
     );
   }

@@ -18,7 +18,22 @@ import {
   getEmissionAdminsByPool,
   saveJson,
 } from '../helpers/fileSystem.js';
-import { getNetowkName, isV4Pool, networkConfigs, Pools } from '../helpers/configs.js';
+import {
+  clinicStewardRoleNames,
+  collectorRoleNames,
+  getNetowkName,
+  ghoRoleNames,
+  granularGuardianRoleNames,
+  horizonProtocolRoleNames,
+  isV4Pool,
+  networkConfigs,
+  Pools,
+  protocolRoleNames,
+  umbrellaIncentivesRoleNames,
+  umbrellaRoleNames,
+} from '../helpers/configs.js';
+import { getKnownRoleNames } from '../helpers/adminRoles.js';
+import { getRwaATokenManagerRoleNames } from './horizonPermissions.js';
 import {
   parseCliArgs,
   getNetworksToProcess,
@@ -69,7 +84,7 @@ const buildPoolInfoContracts = (
 ): Contracts => {
   const networkPermits = getPermissionsByNetwork(network);
   const isWhiteLabel = pool === Pools.V3_WHITE_LABEL;
-  const isLidoOrEtherfi = pool === Pools.LIDO || pool === Pools.ETHERFI;
+  const isLidoOrEtherfiOrHorizon = pool === Pools.LIDO || pool === Pools.ETHERFI || pool === Pools.HORIZON;
   const isV4 = isV4Pool(pool);
 
   if (isV4) {
@@ -82,8 +97,8 @@ const buildPoolInfoContracts = (
     return extractPoolContracts(networkPermits['V3_WHITE_LABEL']) as Contracts;
   }
 
-  if (isLidoOrEtherfi) {
-    // LIDO/ETHERFI pools: current pool + V3's sections (excluding V3's main contracts)
+  if (isLidoOrEtherfiOrHorizon) {
+    // LIDO/ETHERFI/HORIZON pools: current pool + V3's sections (excluding V3's main contracts)
     return {
       ...currentPoolContracts,
       ...networkPermits['V3'].collector?.contracts,
@@ -419,7 +434,7 @@ export const generateTable = (network: string, pool: string): string => {
   // a/v/s tokens (aTokens, variableDebtTokens, stableDebtTokens) are upgradeable
   // via the PoolConfigurator but are not tracked as individual contracts.
   // Their upgradeability is controlled by governance (or PPC for white-label pools).
-  if (pool.includes('V3') || pool.includes('V2') || pool.includes('LIDO') || pool.includes('ETHERFI')) {
+  if (pool.includes('V3') || pool.includes('V2') || pool.includes('LIDO') || pool.includes('ETHERFI') || pool.includes('HORIZON')) {
     decentralizationTableBody += getTableBody([
       `Aave a/v/s tokens`,
       `${pool === Pools.V3_WHITE_LABEL ? 'PPC Multi-sig' : 'Governance'}`,
@@ -648,8 +663,18 @@ export const generateTable = (network: string, pool: string): string => {
     readmeByNetwork += guardianTable + '\n';
   }
   // Admins table
+  const poolConfig = networkConfigs[Number(network)].pools[pool];
+  const adminRoleNames = poolConfig?.ghoBlock
+    ? ghoRoleNames
+    : pool === Pools.HORIZON
+      ? horizonProtocolRoleNames
+      : protocolRoleNames;
   readmeByNetwork += generateRoleTable(
-    { title: 'Admins', roles: poolPermitsByContract.roles?.role },
+    {
+      title: 'Admins',
+      roles: poolPermitsByContract.roles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: adminRoleNames }),
+    },
     tableCtx,
   );
 
@@ -671,7 +696,11 @@ export const generateTable = (network: string, pool: string): string => {
 
   // Granular Guardian Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Granular Guardian Admins', roles: poolPermitsByContract.govV3?.ggRoles?.role },
+    {
+      title: 'Granular Guardian Admins',
+      roles: poolPermitsByContract.govV3?.ggRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: granularGuardianRoleNames }),
+    },
     tableCtx,
   );
 
@@ -680,19 +709,43 @@ export const generateTable = (network: string, pool: string): string => {
     ? { ...poolPermitsByContract.umbrella.umbrellaRoles.role, ...poolPermitsByContract.umbrella.umbrellaIncentivesRoles.role }
     : undefined;
   readmeByNetwork += generateRoleTable(
-    { title: 'Umbrella Admins', roles: umbrellaRoles },
+    {
+      title: 'Umbrella Admins',
+      roles: umbrellaRoles,
+      knownRoleNames: getKnownRoleNames({
+        roleNames: [...umbrellaRoleNames, ...umbrellaIncentivesRoleNames],
+      }),
+    },
+    tableCtx,
+  );
+
+  // RwaATokenManager Admins table (Horizon)
+  readmeByNetwork += generateRoleTable(
+    {
+      title: 'RwaATokenManager Admins',
+      roles: poolPermitsByContract.rwaATokenManager?.rwaATokenManagerRoles?.role,
+      knownRoleNames: getRwaATokenManagerRoleNames(poolConfig?.addressBook ?? {}),
+    },
     tableCtx,
   );
 
   // Collector Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Collector Admins', roles: poolPermitsByContract.collector?.cRoles?.role },
+    {
+      title: 'Collector Admins',
+      roles: poolPermitsByContract.collector?.cRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: collectorRoleNames, collector: true }),
+    },
     tableCtx,
   );
 
   // Clinic Steward Admins table
   readmeByNetwork += generateRoleTable(
-    { title: 'Clinic Steward Admins', roles: poolPermitsByContract.clinicSteward?.clinicStewardRoles?.role },
+    {
+      title: 'Clinic Steward Admins',
+      roles: poolPermitsByContract.clinicSteward?.clinicStewardRoles?.role,
+      knownRoleNames: getKnownRoleNames({ roleNames: clinicStewardRoleNames }),
+    },
     tableCtx,
   );
 
