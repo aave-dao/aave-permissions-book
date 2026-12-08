@@ -126,6 +126,21 @@
                 "address": "0xC5762E5A5c12886D4F6768549A9C605823d029E9",
                 "owners": [],
                 "signersThreshold": 0
+              },
+              {
+                "address": "0x996126C29374EbBA1A3AC91c2564C29D0E634765",
+                "owners": [],
+                "signersThreshold": 0
+              },
+              {
+                "address": "0x3Fe54E476007CB315B23284BC1064cCC01a1f666",
+                "owners": [],
+                "signersThreshold": 0
+              },
+              {
+                "address": "0x6bDBAF2B3aCdA83391D1C30b58dD137C5767eAdd",
+                "owners": [],
+                "signersThreshold": 0
               }
             ],
             "functions": [
@@ -162,6 +177,21 @@
               },
               {
                 "address": "0xC5762E5A5c12886D4F6768549A9C605823d029E9",
+                "owners": [],
+                "signersThreshold": 0
+              },
+              {
+                "address": "0x996126C29374EbBA1A3AC91c2564C29D0E634765",
+                "owners": [],
+                "signersThreshold": 0
+              },
+              {
+                "address": "0x3Fe54E476007CB315B23284BC1064cCC01a1f666",
+                "owners": [],
+                "signersThreshold": 0
+              },
+              {
+                "address": "0x6bDBAF2B3aCdA83391D1C30b58dD137C5767eAdd",
                 "owners": [],
                 "signersThreshold": 0
               },
@@ -861,7 +891,10 @@
         ],
         "RISK_ADMIN": [
           "0xd2D586f849620ef042FE3aF52eAa10e9b78bf7De",
-          "0xC5762E5A5c12886D4F6768549A9C605823d029E9"
+          "0xC5762E5A5c12886D4F6768549A9C605823d029E9",
+          "0x996126C29374EbBA1A3AC91c2564C29D0E634765",
+          "0x3Fe54E476007CB315B23284BC1064cCC01a1f666",
+          "0x6bDBAF2B3aCdA83391D1C30b58dD137C5767eAdd"
         ],
         "FLASH_BORROWER": [
           "0x219ac6dA971dE6d943cffD1BD62abde71525d382",
@@ -1311,6 +1344,24 @@
     "ppc": {},
     "agentHub": {
       "contracts": {
+        "BorrowCap_CoreAgent": {
+          "address": "0x3Fe54E476007CB315B23284BC1064cCC01a1f666",
+          "modifiers": [
+            {
+              "modifier": "onlyAgentHub",
+              "addresses": [
+                {
+                  "address": "0xf4F2bc657abe96863dC1Ae17C9e9fFfc2B420e7B",
+                  "owners": [],
+                  "signersThreshold": 0
+                }
+              ],
+              "functions": [
+                "inject"
+              ]
+            }
+          ]
+        },
         "AgentHub": {
           "address": "0xf4F2bc657abe96863dC1Ae17C9e9fFfc2B420e7B",
           "proxyAdmin": "0xadc0c2ef92dadb421466f10254922a7f65a71f2b",
@@ -1336,6 +1387,19 @@
             {
               "modifier": "onlyOwnerOrAgentAdmin",
               "addresses": [
+                {
+                  "address": "0xCb45E82419baeBCC9bA8b1e5c7858e48A3B26Ea6",
+                  "owners": [
+                    "0x3fa960f8355D00874D9C7E3350147f5E94859bc2",
+                    "0xa2DCdD6e0b5e0d118E2Fa8922552AC0Fe26EFe58",
+                    "0xb291232F480F41c75802C4a60F1D2AC03404Afef",
+                    "0xe6838d834674eC35EDd53D485770Baa10bdd6AAe",
+                    "0xc2674C1A1aF0557E1d217fF4F13DF44A637c7C13",
+                    "0x4Ab2Bed1d667260dB34244Ba412817651C2dD52b",
+                    "0xd4af2E86a27F8F77B0556E081F97B215C9cA8f2E"
+                  ],
+                  "signersThreshold": 4
+                },
                 {
                   "address": "0xFF1137243698CaA18EE364Cc966CF0e02A4e6327",
                   "owners": [],
@@ -1377,6 +1441,38 @@
                 "changeProxyAdmin",
                 "upgrade",
                 "upgradeAndCall"
+              ]
+            }
+          ]
+        },
+        "RangeValidationModule": {
+          "address": "0x039C0E59F728bA984dFAA96dFF977B977aA82Beb",
+          "modifiers": [
+            {
+              "modifier": "onlyHubOwnerOrAgentAdmin",
+              "addresses": [
+                {
+                  "address": "0xCb45E82419baeBCC9bA8b1e5c7858e48A3B26Ea6",
+                  "owners": [
+                    "0x3fa960f8355D00874D9C7E3350147f5E94859bc2",
+                    "0xa2DCdD6e0b5e0d118E2Fa8922552AC0Fe26EFe58",
+                    "0xb291232F480F41c75802C4a60F1D2AC03404Afef",
+                    "0xe6838d834674eC35EDd53D485770Baa10bdd6AAe",
+                    "0xc2674C1A1aF0557E1d217fF4F13DF44A637c7C13",
+                    "0x4Ab2Bed1d667260dB34244Ba412817651C2dD52b",
+                    "0xd4af2E86a27F8F77B0556E081F97B215C9cA8f2E"
+                  ],
+                  "signersThreshold": 4
+                },
+                {
+                  "address": "0xFF1137243698CaA18EE364Cc966CF0e02A4e6327",
+                  "owners": [],
+                  "signersThreshold": 0
+                }
+              ],
+              "functions": [
+                "setDefaultRangeConfig",
+                "setRangeConfigByMarket"
               ]
             }
           ]
