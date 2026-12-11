@@ -1629,6 +1629,43 @@
           }
         ]
       },
+      "LlamaRiskCapsBorrowForwarder": {
+        "address": "0x8E2E0b82046B6eB4E7970E3a7fE646a86E1aD616",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "setCaller",
+              "setLimits",
+              "transferOwnership"
+            ]
+          },
+          {
+            "modifier": "onlyCaller",
+            "addresses": [
+              {
+                "address": "0x47c71dFEB55Ebaa431Ae3fbF99Ea50e0D3d30fA8",
+                "owners": [
+                  "0x2B99790c35a401be873FA7Eb514D9220736BB1cA",
+                  "0xb291232F480F41c75802C4a60F1D2AC03404Afef"
+                ],
+                "signersThreshold": 2
+              }
+            ],
+            "functions": [
+              "raiseCapAndBorrow",
+              "raiseCapAndBorrowBatch"
+            ]
+          }
+        ]
+      },
       "LlamaRiskCapsReducerOracle": {
         "address": "0x4523904BC22C54468C9D5622705Bf507a8cd3420",
         "modifiers": []
