@@ -170,11 +170,13 @@ export const resolveLlamaRiskModifiers = async (
   // Caps stack
   // ---------------------------------------------------------------------------
 
+  // Where the caps stack has no Router of its own (Ethereum), it publishes through the PT Router.
   if (addressBook.LLAMARISK_CAPS_RISK_ORACLE) {
     await resolveRiskOracle(
       "LlamaRiskCapsRiskOracle",
       addressBook.LLAMARISK_CAPS_RISK_ORACLE as string,
-      addressBook.LLAMARISK_CAPS_RISK_ORACLE_ROUTER as string | undefined,
+      (addressBook.LLAMARISK_CAPS_RISK_ORACLE_ROUTER ??
+        addressBook.LLAMARISK_RISK_ORACLE_ROUTER) as string | undefined,
     );
   }
 
