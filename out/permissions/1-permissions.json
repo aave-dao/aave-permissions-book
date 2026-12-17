@@ -1518,8 +1518,6 @@
           "0x2CFe3ec4d5a6811f4B8067F0DE7e47DfA938Aa30"
         ],
         "FLASH_BORROWER": [
-          "0xd9D8e68717Ce24CCbf162868aaad7E38d81b05d1",
-          "0x72915D41982DfCAf30b871290618E59C45Edba7F",
           "0x8761e0370f94f68Db8EaA731f4fC581f6AD0Bd68",
           "0xab515542d621574f9b5212d50593cD0C07e641bD",
           "0x85105b7E11c442Ca6fF6b4d90d7a439f68376Ac4",
@@ -1531,7 +1529,8 @@
           "0x49d9409111a6363d82C4371fFa43fAEA660C917B",
           "0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7",
           "0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83",
-          "0x0C6F0D008B5Ee6CdFbb8BF1CFB0148052e96ac14"
+          "0x0C6F0D008B5Ee6CdFbb8BF1CFB0148052e96ac14",
+          "0x9cA3983b3bD35609B78686BEDe00f70058f3aF0b"
         ],
         "RISK_ADMIN": [
           "0x98217A06721Ebf727f2C8d9aD7718ec28b7aAe34",
@@ -11448,8 +11447,6 @@
           "0x2CFe3ec4d5a6811f4B8067F0DE7e47DfA938Aa30"
         ],
         "FLASH_BORROWER": [
-          "0xd9D8e68717Ce24CCbf162868aaad7E38d81b05d1",
-          "0x72915D41982DfCAf30b871290618E59C45Edba7F",
           "0x8761e0370f94f68Db8EaA731f4fC581f6AD0Bd68",
           "0xab515542d621574f9b5212d50593cD0C07e641bD",
           "0x85105b7E11c442Ca6fF6b4d90d7a439f68376Ac4",
@@ -11461,7 +11458,8 @@
           "0x49d9409111a6363d82C4371fFa43fAEA660C917B",
           "0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7",
           "0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83",
-          "0x0C6F0D008B5Ee6CdFbb8BF1CFB0148052e96ac14"
+          "0x0C6F0D008B5Ee6CdFbb8BF1CFB0148052e96ac14",
+          "0x9cA3983b3bD35609B78686BEDe00f70058f3aF0b"
         ],
         "RISK_ADMIN": [
           "0x98217A06721Ebf727f2C8d9aD7718ec28b7aAe34",
@@ -11768,6 +11766,36 @@
     },
     "tokenizationSpokes": {
       "contracts": {
+        "waCoreUSAT TokenizationSpoke (0x099de2…)": {
+          "address": "0x099dE2AE0b5122112549Dc4bB868edb66631e937",
+          "modifiers": [],
+          "proxyAdmin": "0xde6e16b970fcbf39a54a05c937e85151ddef6be1"
+        },
+        "_waCoreUSAT TokenizationSpoke (0x099de2…) ProxyAdmin": {
+          "address": "0xde6e16b970fcbf39a54a05c937e85151ddef6be1",
+          "modifiers": [
+            {
+              "modifier": "onlyOwner",
+              "addresses": [
+                {
+                  "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
+                  "owners": [
+                    "0x6F0A37801E9dC215AA70117553B5501e65FEea0C",
+                    "0xbf113Fa52454A94185b65e6f2E818B7f178f937a",
+                    "0x75C26ED4D9c5D331665766394D933E12f8597a55",
+                    "0x437B97618dFB8c8B1f403Bd2E9436730f0f9D884",
+                    "0xc0A15667D6c63ac2CBFCAf5ABbFA0639018B2065",
+                    "0x9AB4e51a7cd8cE1279D9dbfA01Ad61367C3e3749",
+                    "0x76c82c2cB7C5dB3B053A251F3281081C6EC40FDF",
+                    "0x606dC57cd166643760E049609bfd1D8a698D3bAc"
+                  ],
+                  "signersThreshold": 5
+                }
+              ],
+              "functions": []
+            }
+          ]
+        },
         "CORE WETH TokenizationSpoke": {
           "address": "0x7320CF22Ac095bA2a2e0a652F77efB836c2E751b",
           "modifiers": [],
@@ -13115,6 +13143,18 @@
           "0x6c044c0d3801499bcabfad458b70880bc518e9f7",
           "0x51305839ce822a7b4b12aa7d86ea7005052d575c",
           "0xfbc184337dc6595d8bf62968bda46e7de7af9c3d"
+        ]
+      }
+    },
+    "untracked": {
+      "0x099de2ae0b5122112549dc4bb868edb66631e937": {
+        "name": "waCoreUSAT TokenizationSpoke (0x099de2…)",
+        "type": "TokenizationSpoke",
+        "hubs": [
+          "0xcca852bc40e560adc3b1cc58ca5b55638ce826c9"
+        ],
+        "sources": [
+          "hubSpokeList"
         ]
       }
     }

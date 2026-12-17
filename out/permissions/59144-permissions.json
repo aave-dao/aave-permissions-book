@@ -524,7 +524,8 @@
         ],
         "ASSET_LISTING_ADMIN": [],
         "FLASH_BORROWER": [
-          "0x3171FC716942a40DEDe8dD0B7885dd9f44eca176"
+          "0x3171FC716942a40DEDe8dD0B7885dd9f44eca176",
+          "0x8C6eC1A4869e2B307Ee1667e1c18D5776b61CCe3"
         ],
         "RISK_ADMIN": [
           "0xE77aF99210AC55939e1ba0bFC6A9a20E1Da73b25"

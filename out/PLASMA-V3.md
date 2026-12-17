@@ -142,7 +142,7 @@
 |  POOL_ADMIN |  [Executor_lvl1](https://plasmascan.to//address/0x47aAdaAE1F05C978E6aBb7568d11B7F6e0FC4d6A) | |--------|--------|
 |  EMERGENCY_ADMIN |  [Aave Protocol Guardian Plasma](https://plasmascan.to//address/0xEf323B194caD8e02D9E5D8F07B34f625f1c088f1) | |--------|--------|
 |  ASSET_LISTING_ADMIN |   | |--------|--------|
-|  FLASH_BORROWER |  [0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7](https://plasmascan.to//address/0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7), [0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83](https://plasmascan.to//address/0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83) | |--------|--------|
+|  FLASH_BORROWER |  [0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7](https://plasmascan.to//address/0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7), [0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83](https://plasmascan.to//address/0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83), [0x9d1D7A0dD5e82cCe9CC131eC0C807B0F543be70e](https://plasmascan.to//address/0x9d1D7A0dD5e82cCe9CC131eC0C807B0F543be70e) | |--------|--------|
 |  RISK_ADMIN |  [0xA5Ba213867E175A182a5dd6A9193C6158738105A](https://plasmascan.to//address/0xA5Ba213867E175A182a5dd6A9193C6158738105A), [Manual AGRS](https://plasmascan.to//address/0xdDE20B20E21a6F3b7080e740b684CDf5b764B80D), [PendleDiscountRateAgent](https://plasmascan.to//address/0xC0F2BC223262338959732896758a9Fe95d2b4E29), [EModeCategoryAgent](https://plasmascan.to//address/0xBcFaBC3ea806d4755ED3F1eA2C5EAE92706Beb29) | |--------|--------|
 
 ### Granular Guardian Admins
