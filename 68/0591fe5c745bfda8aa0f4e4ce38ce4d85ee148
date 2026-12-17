@@ -1,0 +1,37 @@
+helpers/configs/networks/index.ts
+  s_01e2846b334792::t_521eae236e8127 27
+  s_01e2846b334792::t_3211216f81dc8d 59
+helpers/rpc.ts
+  s_01e2846b334792::t_c7c69b9bcaf24d 42
+helpers/configs/networks/tempo.ts
+  s_01e2846b334792::t_02134da716b0db 20-22
+  s_01e2846b334792::t_6ff712d97df843 1-19,23-55
+README.md
+  s_01e2846b334792::t_c47d9cf219bdc8 64
+out/TEMPO-V4.md
+  s_01e2846b334792::t_1a315d1e7d43f7 1-86
+out/permissions/4217-permissions.json
+  s_01e2846b334792::t_d3c54f819bc9bb 1-580
+out/permissions/metadata/4217-metadata.json
+  s_01e2846b334792::t_b870be42a550f4 1-37
+package-lock.json
+  s_01e2846b334792::t_be2950342bbc73 12,39-41,55,533-544,846-848,861,868,872-874,1015-1017,1032-1033,1036,1040-1042,1049-1051,1088-1090,1327-1334,1542-1544,1550,1629-1631,1639-1640,1644-1646
+package.json
+  s_01e2846b334792::t_149c1b19256c60 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "680591fe5c745bfda8aa0f4e4ce38ce4d85ee148",
+  "prompts": {},
+  "sessions": {
+    "s_01e2846b334792": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edb07ebc-7716-4352-8aff-e47cf1f1d53d",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "DhairyaSethi <55102840+DhairyaSethi@users.noreply.github.com>"
+    }
+  }
+}
