@@ -61,6 +61,7 @@ A [permissions document](./out) has been generated for every pool on every netwo
 |  ZKSYNC |  V3 |  [Permissions](./out/ZKSYNC-V3.md#contracts) | |--------|--------|--------|
 |  METIS |  V3 |  [Permissions](./out/METIS-V3.md#contracts) | |--------|--------|--------|
 |  SONEIUM |  V3 |  [Permissions](./out/SONEIUM-V3.md#contracts) | |--------|--------|--------|
+|  TEMPO |  V4 |  [Permissions](./out/TEMPO-V4.md#contracts) | |--------|--------|--------|
 |  MEGAETH |  V3 |  [Permissions](./out/MEGAETH-V3.md#contracts) | |--------|--------|--------|
 |  MANTLE |  V3 |  [Permissions](./out/MANTLE-V3.md#contracts) | |--------|--------|--------|
 |  MANTLE |  GHO |  [Permissions](./out/MANTLE-GHO.md#contracts) | |--------|--------|--------|
