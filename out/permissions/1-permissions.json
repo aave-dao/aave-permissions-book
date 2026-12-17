@@ -3988,7 +3988,7 @@
   "LIDO": {
     "contracts": {
       "PoolAddressesProvider": {
-        "address": "0xcfBf336fe147D643B9Cb705648500e101504B16d",
+        "address": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyOwner",
@@ -4016,7 +4016,7 @@
       },
       "Pool": {
         "address": "0x4e033931ad43597d96D6bcc25c280717730B58B1",
-        "proxyAdmin": "0xcfBf336fe147D643B9Cb705648500e101504B16d",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyPoolConfigurator",
@@ -4054,7 +4054,7 @@
       },
       "PoolConfigurator": {
         "address": "0x342631c6CeFC9cfbf97b2fe4aa242a236e1fd517",
-        "proxyAdmin": "0xcfBf336fe147D643B9Cb705648500e101504B16d",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyPoolAdmin",
@@ -4224,7 +4224,7 @@
       },
       "RewardsController": {
         "address": "0x8164Cc65827dcFe994AB23944CBC90e0aa80bFcb",
-        "proxyAdmin": "0xcfBf336fe147D643B9Cb705648500e101504B16d",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyEmissionManager",
@@ -4392,7 +4392,7 @@
         ]
       },
       "ACLManager": {
-        "address": "0x013E2C7567b6231e865BB9273F8c7656103611c0",
+        "address": "0xc2aaCf6553D20d1e9d78E365AAba8032af9c85b0",
         "modifiers": [
           {
             "modifier": "onlyRole",
@@ -4952,7 +4952,7 @@
   "ETHERFI": {
     "contracts": {
       "PoolAddressesProvider": {
-        "address": "0xeBa440B438Ad808101d1c451C1C5322c90BEFCdA",
+        "address": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyOwner",
@@ -4980,7 +4980,7 @@
       },
       "Pool": {
         "address": "0x0AA97c284e98396202b6A04024F5E2c65026F3c0",
-        "proxyAdmin": "0xeBa440B438Ad808101d1c451C1C5322c90BEFCdA",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyPoolConfigurator",
@@ -5018,7 +5018,7 @@
       },
       "PoolConfigurator": {
         "address": "0x8438F4D29D895d75C86BDC25360c25eF0607E65d",
-        "proxyAdmin": "0xeBa440B438Ad808101d1c451C1C5322c90BEFCdA",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyPoolAdmin",
@@ -5178,7 +5178,7 @@
       },
       "RewardsController": {
         "address": "0x8164Cc65827dcFe994AB23944CBC90e0aa80bFcb",
-        "proxyAdmin": "0xeBa440B438Ad808101d1c451C1C5322c90BEFCdA",
+        "proxyAdmin": "0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e",
         "modifiers": [
           {
             "modifier": "onlyEmissionManager",
@@ -5346,7 +5346,7 @@
         ]
       },
       "ACLManager": {
-        "address": "0x3cE8E2eb6501d4705477643E96881B1bef6A2DB3",
+        "address": "0xc2aaCf6553D20d1e9d78E365AAba8032af9c85b0",
         "modifiers": [
           {
             "modifier": "onlyRole",
