@@ -1,0 +1,24 @@
+out/permissions/metadata/4217-metadata.json
+  s_01e2846b334792::t_b78e51e7c611b3 3,18
+out/TEMPO-V4.md
+  s_01e2846b334792::t_b78e51e7c611b3 6,8,10,18,30-36,38,49,51,53,55,66,81,83-86,88-90
+out/permissions/4217-permissions.json
+  s_01e2846b334792::t_b78e51e7c611b3 14-27,40-55,62-77,92-103,117,159-172,187-202,218-229,243,246-259,309-330,342-353,504-505,508-515,518,521-525,528-529,631-642,669-690,709-730,749-770,790-810
+  s_01e2846b334792::t_6ff8f8d0d0f254 811
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4703f73d17de490df77e453742b9bb33cdd4532f",
+  "prompts": {},
+  "sessions": {
+    "s_01e2846b334792": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edb07ebc-7716-4352-8aff-e47cf1f1d53d",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "DhairyaSethi <55102840+DhairyaSethi@users.noreply.github.com>"
+    }
+  }
+}
