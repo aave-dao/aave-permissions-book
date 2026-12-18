@@ -38,7 +38,11 @@ const v3Pool = createV3Pool({
   umbrellaBlock: 22346140,
   umbrellaIncentivesBlock: 22346130,
   clinicStewardBlock: 21967120,
-  addressBook: { ...AaveV3Ethereum, ...MiscEthereum, ...GhoEthereum },
+  addressBook: {
+    ...AaveV3Ethereum,
+    ...MiscEthereum,
+    ...GhoEthereum,
+  },
   governanceAddressBook: GovernanceV3Ethereum,
   umbrellaAddressBook: UmbrellaEthereum,
   ppcPermissionsJson: './statics/functionsPermissionsPpcV1.json',

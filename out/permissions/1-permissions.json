@@ -1504,6 +1504,190 @@
             ]
           }
         ]
+      },
+      "LlamaRiskCapsRiskOracle": {
+        "address": "0x1dc77289a6f6A03419d6773047A479b1A42dfE41",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x1a0267E9E5929a5914Ae9DbBf23Bc07B14365471",
+                "owners": [
+                  "0xb3c2337f50D597e6239cE03f0B0023407Dc6A417",
+                  "0x560681900Fa88Ea4A2F78C62C4a1aC6F8B8B11cB",
+                  "0x8811e7DFef1CfFD041A9fd39F7e42D0eEd7eCcC3",
+                  "0x49cE85E1c55cb5b41b8Da2Db85826E3b63A47E00"
+                ],
+                "signersThreshold": 2
+              }
+            ],
+            "functions": [
+              "addAuthorizedSender",
+              "removeAuthorizedSender",
+              "addUpdateType",
+              "transferOwnership",
+              "renounceOwnership"
+            ]
+          },
+          {
+            "modifier": "onlyAuthorized",
+            "addresses": [
+              {
+                "address": "0x1D85000D54ea1185C43E4f2b32833524d3cF3507",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "publishRiskParameterUpdate",
+              "publishBulkRiskParameterUpdates"
+            ]
+          }
+        ]
+      },
+      "LlamaRiskCapsParameterRegistry": {
+        "address": "0xf2482741fD460ED5177eF252B0BD33641D721019",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "setUpdater",
+              "transferOwnership"
+            ]
+          },
+          {
+            "modifier": "onlyUpdater",
+            "addresses": [
+              {
+                "address": "0x1a0267E9E5929a5914Ae9DbBf23Bc07B14365471",
+                "owners": [
+                  "0xb3c2337f50D597e6239cE03f0B0023407Dc6A417",
+                  "0x560681900Fa88Ea4A2F78C62C4a1aC6F8B8B11cB",
+                  "0x8811e7DFef1CfFD041A9fd39F7e42D0eEd7eCcC3",
+                  "0x49cE85E1c55cb5b41b8Da2Db85826E3b63A47E00"
+                ],
+                "signersThreshold": 2
+              }
+            ],
+            "functions": [
+              "addMarket",
+              "setMarketParams",
+              "removeMarket",
+              "addReserve",
+              "setReserveOverride",
+              "setEnabled",
+              "removeReserve"
+            ]
+          }
+        ]
+      },
+      "LlamaRiskCapsRangeValidationModule": {
+        "address": "0x0668c12F4B50FFb124CCB0aDD2f3C0E5097fEEcE",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "setAgent",
+              "setBounds",
+              "setRiskCouncil",
+              "transferOwnership"
+            ]
+          },
+          {
+            "modifier": "onlyRiskCouncilOrOwner",
+            "addresses": [
+              {
+                "address": "0x47c71dFEB55Ebaa431Ae3fbF99Ea50e0D3d30fA8",
+                "owners": [
+                  "0x2B99790c35a401be873FA7Eb514D9220736BB1cA",
+                  "0xb291232F480F41c75802C4a60F1D2AC03404Afef"
+                ],
+                "signersThreshold": 2
+              },
+              {
+                "address": "0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "setRateLimitConfig",
+              "setOnboarding"
+            ]
+          },
+          {
+            "modifier": "onlyRiskCouncil",
+            "addresses": [
+              {
+                "address": "0x47c71dFEB55Ebaa431Ae3fbF99Ea50e0D3d30fA8",
+                "owners": [
+                  "0x2B99790c35a401be873FA7Eb514D9220736BB1cA",
+                  "0xb291232F480F41c75802C4a60F1D2AC03404Afef"
+                ],
+                "signersThreshold": 2
+              }
+            ],
+            "functions": [
+              "setHold"
+            ]
+          }
+        ]
+      },
+      "LlamaRiskCapsBorrowForwarder": {
+        "address": "0x8E2E0b82046B6eB4E7970E3a7fE646a86E1aD616",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "setCaller",
+              "setLimits",
+              "transferOwnership"
+            ]
+          },
+          {
+            "modifier": "onlyCaller",
+            "addresses": [
+              {
+                "address": "0x47c71dFEB55Ebaa431Ae3fbF99Ea50e0D3d30fA8",
+                "owners": [
+                  "0x2B99790c35a401be873FA7Eb514D9220736BB1cA",
+                  "0xb291232F480F41c75802C4a60F1D2AC03404Afef"
+                ],
+                "signersThreshold": 2
+              }
+            ],
+            "functions": [
+              "raiseCapAndBorrow",
+              "raiseCapAndBorrowBatch"
+            ]
+          }
+        ]
+      },
+      "LlamaRiskCapsReducerOracle": {
+        "address": "0x4523904BC22C54468C9D5622705Bf507a8cd3420",
+        "modifiers": []
       }
     },
     "roles": {
