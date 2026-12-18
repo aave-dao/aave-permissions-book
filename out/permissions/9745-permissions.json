@@ -515,6 +515,51 @@
           }
         ]
       },
+      "PoolExposureSteward": {
+        "address": "0xB5c5D35553826d681F3f3CC5Bae6cfA0446dE706",
+        "modifiers": [
+          {
+            "modifier": "onlyOwner",
+            "addresses": [
+              {
+                "address": "0x47aAdaAE1F05C978E6aBb7568d11B7F6e0FC4d6A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "approvePool",
+              "revokePool"
+            ]
+          },
+          {
+            "modifier": "onlyOwnerOrGuardian",
+            "addresses": [
+              {
+                "address": "0x22740deBa78d5a0c24C58C740e3715ec29de1bFa",
+                "owners": [
+                  "0x9DE1d45e2786b03498289959203F25b29B4D1193",
+                  "0x4b752551fC6345A7de82F76fd7a5015CA16d1a74",
+                  "0xb291232F480F41c75802C4a60F1D2AC03404Afef"
+                ],
+                "signersThreshold": 2
+              },
+              {
+                "address": "0x47aAdaAE1F05C978E6aBb7568d11B7F6e0FC4d6A",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
+            "functions": [
+              "depositV3",
+              "withdrawV3",
+              "withdrawV2",
+              "migrateV2toV3",
+              "migrateBetweenV3"
+            ]
+          }
+        ]
+      },
       "Manual AGRS": {
         "address": "0xdDE20B20E21a6F3b7080e740b684CDf5b764B80D",
         "modifiers": [
@@ -739,7 +784,8 @@
         "ASSET_LISTING_ADMIN": [],
         "FLASH_BORROWER": [
           "0x352423e2fA5D5c99343d371C9e3bC56C87723Cc7",
-          "0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83"
+          "0xD2CC30cB0e77B80a34b879ccB6da67799e4ecD83",
+          "0x9d1D7A0dD5e82cCe9CC131eC0C807B0F543be70e"
         ],
         "RISK_ADMIN": [
           "0xA5Ba213867E175A182a5dd6A9193C6158738105A",
