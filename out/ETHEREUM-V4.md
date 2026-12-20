@@ -31,7 +31,6 @@
 ### TokenizationSpokes upgradeability
 | contract |upgradeable by |
 |----------|----------|
-|  [waCoreUSAT TokenizationSpoke (0x099de2…)](https://etherscan.io/address/0x099dE2AE0b5122112549Dc4bB868edb66631e937) |  V4 Security Council | |--------|--------|
 |  [CORE WETH TokenizationSpoke](https://etherscan.io/address/0x7320CF22Ac095bA2a2e0a652F77efB836c2E751b) |  V4 Security Council | |--------|--------|
 |  [CORE wstETH TokenizationSpoke](https://etherscan.io/address/0xcb0E7dA9c635628f6d4827355AeCa75aB8d3560f) |  V4 Security Council | |--------|--------|
 |  [CORE weETH TokenizationSpoke](https://etherscan.io/address/0x559cEc2C840D9DBB18936Afc5E5341D78bfC7Cbe) |  V4 Security Council | |--------|--------|
@@ -50,6 +49,7 @@
 |  [CORE AAVE TokenizationSpoke](https://etherscan.io/address/0x0A65197b16C5969F92672051c9C9C0C75B369135) |  V4 Security Council | |--------|--------|
 |  [CORE LINK TokenizationSpoke](https://etherscan.io/address/0xE69C2045095C8Ab3E2a7d77de2328faE5baF797c) |  V4 Security Council | |--------|--------|
 |  [CORE cirBTC TokenizationSpoke](https://etherscan.io/address/0x092508a2Eb395cb3861a3fdB65405744d706476f) |  V4 Security Council | |--------|--------|
+|  [CORE USAT TokenizationSpoke](https://etherscan.io/address/0x099dE2AE0b5122112549Dc4bB868edb66631e937) |  V4 Security Council | |--------|--------|
 |  [PLUS PT sUSDE 7MAY2026 TokenizationSpoke](https://etherscan.io/address/0x90774889c22D2F2Adf44da1f04C7c95542590df4) |  V4 Security Council | |--------|--------|
 |  [PLUS PT USDe 7MAY2026 TokenizationSpoke](https://etherscan.io/address/0xdd2Eb78BF9e6aC5068B95aD2d451e8c9Af10ac81) |  V4 Security Council | |--------|--------|
 |  [PLUS sUSDe TokenizationSpoke](https://etherscan.io/address/0x24f8c062e1E0451736C1D6E023510DA262a41df4) |  V4 Security Council | |--------|--------|
@@ -184,9 +184,4 @@
 |  SPOKE_CONFIGURATOR_ROLE |  [SpokeConfigurator](https://etherscan.io/address/0x9BFFf48BFb5A7AE70c348d4d4cb97E8DEFa5389a) | |--------|--------|
 |  SPOKE_USER_POSITION_UPDATER_ROLE |   | |--------|--------|
 |  SPOKE_CONFIGURATOR_DOMAIN_ADMIN_ROLE |  [V4 Security Council](https://etherscan.io/address/0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9), [V4 Security Council Executor](https://etherscan.io/address/0x14339e2178A954d5FB839D5Ff31644fE0F25F517), [Executor_lvl1](https://etherscan.io/address/0x5300A1a15135EA4dc7aD5a167152C01EFc9b192A), [Manual AGRS](https://etherscan.io/address/0x6f48d9Cdb8EE6E17c96B2d8Aec128af426A295c1) | |--------|--------|
-
-### New/untracked hubs and spokes
-| contract |type |hubs |discovered via |
-|----------|----------|----------|----------|
-|  [waCoreUSAT TokenizationSpoke (0x099de2…)](https://etherscan.io/address/0x099de2ae0b5122112549dc4bb868edb66631e937) |  TokenizationSpoke |  [CORE Hub](https://etherscan.io/address/0xCca852Bc40e560adC3b1Cc58CA5b55638ce826c9) |  hubSpokeList | |--------|--------|--------|--------|
 
