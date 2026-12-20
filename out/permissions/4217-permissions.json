@@ -295,22 +295,6 @@
             "modifier": "onlyOwner",
             "addresses": [
               {
-                "address": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
-                "owners": [],
-                "signersThreshold": 0
-              }
-            ],
-            "functions": [
-              "supply",
-              "supplySkimmed",
-              "withdraw",
-              "transfer"
-            ]
-          },
-          {
-            "modifier": "pendingOwner",
-            "addresses": [
-              {
                 "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
                 "owners": [
                   "0x606dC57cd166643760E049609bfd1D8a698D3bAc",
@@ -326,7 +310,10 @@
               }
             ],
             "functions": [
-              "acceptOwnership"
+              "supply",
+              "supplySkimmed",
+              "withdraw",
+              "transfer"
             ]
           }
         ],
@@ -468,6 +455,11 @@
                   "0x6F0A37801E9dC215AA70117553B5501e65FEea0C"
                 ],
                 "signersThreshold": 5
+              },
+              {
+                "address": "0x74516924b6385F7F2290c5d8edd809aFeAe88429",
+                "owners": [],
+                "signersThreshold": 0
               }
             ],
             "functions": [
@@ -480,13 +472,16 @@
     "roles": {
       "role": {
         "DEFAULT_ADMIN": [
-          "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9"
+          "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
+          "0x74516924b6385F7F2290c5d8edd809aFeAe88429"
         ],
         "ASSET_LISTING_ADMIN": [],
         "EMERGENCY_ADMIN": [],
         "FLASH_BORROWER": [],
         "POOL_ADMIN": [],
-        "RISK_ADMIN": []
+        "RISK_ADMIN": [
+          "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9"
+        ]
       }
     },
     "gsmRoles": {},
@@ -657,20 +652,6 @@
               "modifier": "onlyOwner",
               "addresses": [
                 {
-                  "address": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
-                  "owners": [],
-                  "signersThreshold": 0
-                }
-              ],
-              "functions": [
-                "registerSpoke",
-                "renouncePositionManagerRole"
-              ]
-            },
-            {
-              "modifier": "pendingOwner",
-              "addresses": [
-                {
                   "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
                   "owners": [
                     "0x606dC57cd166643760E049609bfd1D8a698D3bAc",
@@ -686,7 +667,8 @@
                 }
               ],
               "functions": [
-                "acceptOwnership"
+                "registerSpoke",
+                "renouncePositionManagerRole"
               ]
             }
           ]
@@ -698,19 +680,6 @@
               "modifier": "onlyOwner",
               "addresses": [
                 {
-                  "address": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
-                  "owners": [],
-                  "signersThreshold": 0
-                }
-              ],
-              "functions": [
-                "registerSpoke"
-              ]
-            },
-            {
-              "modifier": "pendingOwner",
-              "addresses": [
-                {
                   "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
                   "owners": [
                     "0x606dC57cd166643760E049609bfd1D8a698D3bAc",
@@ -726,7 +695,7 @@
                 }
               ],
               "functions": [
-                "acceptOwnership"
+                "registerSpoke"
               ]
             }
           ]
@@ -738,19 +707,6 @@
               "modifier": "onlyOwner",
               "addresses": [
                 {
-                  "address": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
-                  "owners": [],
-                  "signersThreshold": 0
-                }
-              ],
-              "functions": [
-                "registerSpoke"
-              ]
-            },
-            {
-              "modifier": "pendingOwner",
-              "addresses": [
-                {
                   "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
                   "owners": [
                     "0x606dC57cd166643760E049609bfd1D8a698D3bAc",
@@ -766,7 +722,7 @@
                 }
               ],
               "functions": [
-                "acceptOwnership"
+                "registerSpoke"
               ]
             }
           ]
@@ -778,20 +734,6 @@
               "modifier": "onlyOwner",
               "addresses": [
                 {
-                  "address": "0x26D595DdDbAd81Bf976eF6f24686a12A800b141F",
-                  "owners": [],
-                  "signersThreshold": 0
-                }
-              ],
-              "functions": [
-                "registerSpoke",
-                "renouncePositionManagerRole"
-              ]
-            },
-            {
-              "modifier": "pendingOwner",
-              "addresses": [
-                {
                   "address": "0x187AAE17d4931310B3fc75743e7F16Bdc9eD77e9",
                   "owners": [
                     "0x606dC57cd166643760E049609bfd1D8a698D3bAc",
@@ -807,7 +749,8 @@
                 }
               ],
               "functions": [
-                "acceptOwnership"
+                "registerSpoke",
+                "renouncePositionManagerRole"
               ]
             }
           ]
