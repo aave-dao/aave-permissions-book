@@ -39,6 +39,7 @@ const RPC_ENV_BY_CHAIN: Record<number, string> = {
   [ChainId.xLayer]: 'RPC_XLAYER',
   [ChainId.monad]: 'RPC_MONAD',
   [ChainId.arc]: 'RPC_ARC',
+  [ChainId.tempo]: 'RPC_TEMPO',
 };
 
 const getHttpConfig = () => {

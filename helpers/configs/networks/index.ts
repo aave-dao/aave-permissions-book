@@ -24,6 +24,7 @@ import { megaethConfig } from './megaeth.js';
 import { xLayerConfig } from './xlayer.js';
 import { monadConfig } from './monad.js';
 import { arcConfig } from './arc.js';
+import { tempoConfig } from './tempo.js';
 
 /**
  * @notice object that contains the configuration for each pool and network pairing.
@@ -55,4 +56,5 @@ export const networkConfigs: NetworkConfigs = {
   [ChainId.xLayer]: xLayerConfig,
   [ChainId.monad]: monadConfig,
   [ChainId.arc]: arcConfig,
+  [ChainId.tempo]: tempoConfig,
 };
