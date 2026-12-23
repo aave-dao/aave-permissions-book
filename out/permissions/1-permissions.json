@@ -13355,7 +13355,13 @@
           },
           {
             "modifier": "HUB_FEE_MINTER_ROLE",
-            "addresses": [],
+            "addresses": [
+              {
+                "address": "0x769C952ac9Bbb45524790B658fd70938a8A5d19E",
+                "owners": [],
+                "signersThreshold": 0
+              }
+            ],
             "functions": [
               "mintFeeShares"
             ]
@@ -14140,6 +14146,9 @@
         ],
         "101": [
           "0xa0eD3ECC19ab04BD0e6417023824cC4930d77b70"
+        ],
+        "102": [
+          "0x769C952ac9Bbb45524790B658fd70938a8A5d19E"
         ],
         "200": [
           "0x59D15D3f4e86499d64f68ad7096a8D0939dA8343",
