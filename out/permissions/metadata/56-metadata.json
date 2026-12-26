@@ -1,6 +1,6 @@
 {
   "V3": {
-    "latestBlockNumber": 141309830,
+    "latestBlockNumber": 141501662,
     "indexedContracts": {
       "ACL_MANAGER": {
         "address": "0x2D97F8FA96886Fd923c065F5457F9DDd494e3877",
@@ -55,12 +55,12 @@
     }
   },
   "V3_EMISSION": {
-    "latestBlockNumber": 141309832,
+    "latestBlockNumber": 141501674,
     "indexedContracts": {
       "EMISSION_MANAGER": {
         "address": "0x6eD1c70aa357fB8a7e1Eac85aa59e33287Df8f85",
         "deploymentBlock": 33571625,
-        "firstIndexedAt": 141117930
+        "firstIndexedAt": 141309832
       }
     }
   }
